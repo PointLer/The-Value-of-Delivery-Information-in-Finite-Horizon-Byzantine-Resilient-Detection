@@ -1,0 +1,11 @@
+{
+  "candidate_pool_data": "data/larger_rings/candidate_pools.json",
+  "run_manifest": "data/larger_rings/run_manifest.json",
+  "selection_episodes": 2000,
+  "evaluation_episodes": 20000,
+  "rng_api": "numpy.random.default_rng (PCG64 in the recorded environment)",
+  "seed_source": "one saved selection and one fresh evaluation seed per configuration in run_manifest.json",
+  "tie_rules": {"Majority": "fair randomized using the batch tie label", "WPEF": "sink-following"},
+  "wpef_erasure_rule": "deadline_missing_only",
+  "confidence_metadata": "preserve the archived numeric Hoeffding half-width; this package adds no family-wise confidence claim"
+}

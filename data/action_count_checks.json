@@ -1,0 +1,7 @@
+{
+  "two_hop_q3_m2": {"nonempty_actions": 168, "clean_actions": 1, "total_actions": 169},
+  "two_hop_q4_m2": {"nonempty_actions": 288, "clean_actions": 1, "total_actions": 289},
+  "R11_2_m2": {"nonempty_actions": 440, "clean_actions": 1, "total_actions_including_clean": 441},
+  "mechanism_count": 8,
+  "status": "counts are checked by enumeration in the release tests"
+}

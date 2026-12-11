@@ -1,0 +1,18 @@
+{
+  "graph": "ring lattice R(n,a)",
+  "sink": 0,
+  "p_values": [0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95],
+  "structural_cases": [
+    {"n": 8, "a": 1, "m": 1, "T": [1, 2, 3, 4]},
+    {"n": 8, "a": 2, "m": [1, 2, 3], "T": [1, 2]},
+    {"n": 10, "a": 1, "m": 1, "T": [1, 2, 3, 4, 5]},
+    {"n": 10, "a": 2, "m": [1, 2, 3], "T": [1, 2, 3]}
+  ],
+  "configuration_count": 216,
+  "nominal_risk_budget": "beta0 = e_N0(p), the clean Majority risk for the honest roster N0",
+  "information_classes": ["Count", "ID"],
+  "bfs_tie_break": "increasing node identifier",
+  "attack_actions": "all nonempty compromised sets of size at most m crossed with the eight declared source/relay policies; one clean action is used only for the nominal-risk constraint",
+  "risk_tolerance": 1e-9,
+  "milp": {"api": "scipy.optimize.milp", "backend": "HiGHS through SciPy", "mip_rel_gap": 0.0, "threads": 1}
+}

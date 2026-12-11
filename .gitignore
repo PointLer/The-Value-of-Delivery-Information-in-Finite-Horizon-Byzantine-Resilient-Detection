@@ -1,0 +1,39 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Manuscript and LaTeX files must never enter this public package
+*.tex
+*.bib
+*.bst
+*.sty
+*.cls
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+*.synctex.gz
+
+# No paper or generated figure PDFs in the public package
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# Generated outputs and solver scratch files
+outputs/
+scratch/
+tmp/
+*.lp
+*.mps
+*.sol

@@ -1,0 +1,12 @@
+{
+  "graph": "R(11,2)",
+  "sink": 0,
+  "deadline": 3,
+  "attack_budget": 2,
+  "sensing_accuracy": 0.7,
+  "wpef_erasure_rule": "erase a fixed BFS group only if at least one member has not arrived by the deadline",
+  "bfs_tie_break": "increasing node identifier",
+  "group_members": {"1": [1, 3, 5], "2": [2, 4, 6], "9": [7, 8, 9], "10": [10]},
+  "nonempty_attack_count": 440,
+  "clean_action_count": 1
+}

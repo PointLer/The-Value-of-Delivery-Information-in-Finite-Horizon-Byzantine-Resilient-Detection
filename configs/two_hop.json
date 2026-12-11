@@ -1,0 +1,13 @@
+{
+  "network_family": "two-hop witness graph",
+  "sink": 0,
+  "branches": "parent i and child q+i for i=1,...,q",
+  "q_values_for_exact_ablation": [3, 4],
+  "ablation_p_values": [0.7, 0.8],
+  "attack_budget": 2,
+  "source_policies": ["wrong", "correct"],
+  "relay_policies": ["pass_all", "block_correct", "block_wrong", "cut"],
+  "clean_action_count": 1,
+  "risk_evaluation": "exact finite support over both hypotheses and all binary sensor records",
+  "nominal_budget": "the clean Majority risk for the same q and p"
+}

@@ -1,0 +1,3347 @@
+{
+  "contract": {
+    "detector_name": "WPEF",
+    "wpef_erasure_rule": "deadline_missing_only",
+    "group_assignment": "fixed_public_bfs_source_partition",
+    "cross_group_recovery": false,
+    "source_deduplication": "one_vote_per_authenticated_source_id",
+    "tie_rule": "sink_following"
+  },
+  "base_placement_seed": 20260929,
+  "pools": {
+    "20-2-2": {
+      "placements": [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16
+        ],
+        [
+          18
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19
+        ]
+      ],
+      "actions": 144,
+      "random_seeds": {
+        "1": 3424550765,
+        "2": 1574322182
+      }
+    },
+    "20-4-4": {
+      "placements": [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          9,
+          13
+        ],
+        [
+          1,
+          7,
+          13
+        ],
+        [
+          1,
+          8,
+          10,
+          12
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3
+        ],
+        [
+          3,
+          7,
+          15,
+          16
+        ],
+        [
+          4,
+          10,
+          14
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6,
+          7
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          6,
+          7,
+          8,
+          18
+        ],
+        [
+          6,
+          11,
+          14
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          11,
+          12
+        ],
+        [
+          10,
+          11,
+          12,
+          13
+        ],
+        [
+          10,
+          12,
+          14,
+          17
+        ],
+        [
+          12,
+          18,
+          19
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          14,
+          17,
+          19
+        ],
+        [
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          16,
+          17
+        ],
+        [
+          15,
+          16,
+          17,
+          18
+        ],
+        [
+          16,
+          17,
+          18,
+          19
+        ],
+        [
+          17,
+          18,
+          19
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19
+        ]
+      ],
+      "actions": 288,
+      "random_seeds": {
+        "1": 2182037803,
+        "2": 1086773803,
+        "3": 978390028,
+        "4": 2435098836
+      }
+    },
+    "50-2-2": {
+      "placements": [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          25
+        ],
+        [
+          4,
+          20
+        ],
+        [
+          9,
+          31
+        ],
+        [
+          9,
+          47
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          25
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          29
+        ],
+        [
+          30
+        ],
+        [
+          31
+        ],
+        [
+          33,
+          37
+        ],
+        [
+          37
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          48,
+          49
+        ],
+        [
+          49
+        ]
+      ],
+      "actions": 152,
+      "random_seeds": {
+        "1": 2235260622,
+        "2": 1998935194
+      }
+    },
+    "50-4-4": {
+      "placements": [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          24,
+          45
+        ],
+        [
+          1,
+          13,
+          25,
+          37
+        ],
+        [
+          1,
+          17,
+          33
+        ],
+        [
+          1,
+          25
+        ],
+        [
+          3
+        ],
+        [
+          3,
+          21,
+          48
+        ],
+        [
+          3,
+          42
+        ],
+        [
+          5,
+          6,
+          39,
+          40
+        ],
+        [
+          6,
+          13,
+          16
+        ],
+        [
+          7,
+          33
+        ],
+        [
+          11,
+          12,
+          17,
+          48
+        ],
+        [
+          11,
+          24
+        ],
+        [
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          13,
+          14
+        ],
+        [
+          12,
+          13,
+          14,
+          15
+        ],
+        [
+          17,
+          24,
+          36
+        ],
+        [
+          19,
+          24,
+          48
+        ],
+        [
+          19,
+          27,
+          48,
+          49
+        ],
+        [
+          24,
+          42
+        ],
+        [
+          25
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          25,
+          26,
+          27
+        ],
+        [
+          25,
+          26,
+          27,
+          28
+        ],
+        [
+          29
+        ],
+        [
+          37
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          37,
+          38,
+          39
+        ],
+        [
+          37,
+          38,
+          39,
+          40
+        ],
+        [
+          46,
+          47,
+          48,
+          49
+        ],
+        [
+          47,
+          48,
+          49
+        ],
+        [
+          48,
+          49
+        ],
+        [
+          49
+        ]
+      ],
+      "actions": 296,
+      "random_seeds": {
+        "1": 2779843136,
+        "2": 291121158,
+        "3": 953280868,
+        "4": 1633066153
+      }
+    }
+  },
+  "configurations": [
+    {
+      "n": 20,
+      "a": 2,
+      "m": 2,
+      "T": 1,
+      "p": 0.6,
+      "selection_seed": 558842670,
+      "evaluation_seed": 115008849
+    },
+    {
+      "n": 20,
+      "a": 2,
+      "m": 2,
+      "T": 1,
+      "p": 0.7,
+      "selection_seed": 2029752892,
+      "evaluation_seed": 676032818
+    },
+    {
+      "n": 20,
+      "a": 2,
+      "m": 2,
+      "T": 1,
+      "p": 0.8,
+      "selection_seed": 1248363604,
+      "evaluation_seed": 620164908
+    },
+    {
+      "n": 20,
+      "a": 2,
+      "m": 2,
+      "T": 3,
+      "p": 0.6,
+      "selection_seed": 3384030020,
+      "evaluation_seed": 3588146462
+    },
+    {
+      "n": 20,
+      "a": 2,
+      "m": 2,
+      "T": 3,
+      "p": 0.7,
+      "selection_seed": 3534518388,
+      "evaluation_seed": 763081479
+    },
+    {
+      "n": 20,
+      "a": 2,
+      "m": 2,
+      "T": 3,
+      "p": 0.8,
+      "selection_seed": 776327105,
+      "evaluation_seed": 960207350
+    },
+    {
+      "n": 20,
+      "a": 2,
+      "m": 2,
+      "T": 5,
+      "p": 0.6,
+      "selection_seed": 3080351488,
+      "evaluation_seed": 912387185
+    },
+    {
+      "n": 20,
+      "a": 2,
+      "m": 2,
+      "T": 5,
+      "p": 0.7,
+      "selection_seed": 164533771,
+      "evaluation_seed": 1230410640
+    },
+    {
+      "n": 20,
+      "a": 2,
+      "m": 2,
+      "T": 5,
+      "p": 0.8,
+      "selection_seed": 3288771775,
+      "evaluation_seed": 2176156125
+    },
+    {
+      "n": 20,
+      "a": 4,
+      "m": 4,
+      "T": 1,
+      "p": 0.6,
+      "selection_seed": 2795723464,
+      "evaluation_seed": 66816146
+    },
+    {
+      "n": 20,
+      "a": 4,
+      "m": 4,
+      "T": 1,
+      "p": 0.7,
+      "selection_seed": 3981129789,
+      "evaluation_seed": 4256755319
+    },
+    {
+      "n": 20,
+      "a": 4,
+      "m": 4,
+      "T": 1,
+      "p": 0.8,
+      "selection_seed": 1368075822,
+      "evaluation_seed": 2137294328
+    },
+    {
+      "n": 20,
+      "a": 4,
+      "m": 4,
+      "T": 2,
+      "p": 0.6,
+      "selection_seed": 1445332864,
+      "evaluation_seed": 1421958159
+    },
+    {
+      "n": 20,
+      "a": 4,
+      "m": 4,
+      "T": 2,
+      "p": 0.7,
+      "selection_seed": 2772471429,
+      "evaluation_seed": 1147799299
+    },
+    {
+      "n": 20,
+      "a": 4,
+      "m": 4,
+      "T": 2,
+      "p": 0.8,
+      "selection_seed": 2166870310,
+      "evaluation_seed": 2964804159
+    },
+    {
+      "n": 20,
+      "a": 4,
+      "m": 4,
+      "T": 3,
+      "p": 0.6,
+      "selection_seed": 455105623,
+      "evaluation_seed": 1611005014
+    },
+    {
+      "n": 20,
+      "a": 4,
+      "m": 4,
+      "T": 3,
+      "p": 0.7,
+      "selection_seed": 1496203715,
+      "evaluation_seed": 1766041057
+    },
+    {
+      "n": 20,
+      "a": 4,
+      "m": 4,
+      "T": 3,
+      "p": 0.8,
+      "selection_seed": 1252511399,
+      "evaluation_seed": 2761003800
+    },
+    {
+      "n": 50,
+      "a": 2,
+      "m": 2,
+      "T": 1,
+      "p": 0.6,
+      "selection_seed": 3973660316,
+      "evaluation_seed": 3448142672
+    },
+    {
+      "n": 50,
+      "a": 2,
+      "m": 2,
+      "T": 1,
+      "p": 0.7,
+      "selection_seed": 255335273,
+      "evaluation_seed": 228497148
+    },
+    {
+      "n": 50,
+      "a": 2,
+      "m": 2,
+      "T": 1,
+      "p": 0.8,
+      "selection_seed": 4193122377,
+      "evaluation_seed": 3656162226
+    },
+    {
+      "n": 50,
+      "a": 2,
+      "m": 2,
+      "T": 7,
+      "p": 0.6,
+      "selection_seed": 249074676,
+      "evaluation_seed": 2355274011
+    },
+    {
+      "n": 50,
+      "a": 2,
+      "m": 2,
+      "T": 7,
+      "p": 0.7,
+      "selection_seed": 2726384355,
+      "evaluation_seed": 13552422
+    },
+    {
+      "n": 50,
+      "a": 2,
+      "m": 2,
+      "T": 7,
+      "p": 0.8,
+      "selection_seed": 3345008633,
+      "evaluation_seed": 3409796944
+    },
+    {
+      "n": 50,
+      "a": 2,
+      "m": 2,
+      "T": 13,
+      "p": 0.6,
+      "selection_seed": 3766297525,
+      "evaluation_seed": 2623703841
+    },
+    {
+      "n": 50,
+      "a": 2,
+      "m": 2,
+      "T": 13,
+      "p": 0.7,
+      "selection_seed": 77693279,
+      "evaluation_seed": 969075460
+    },
+    {
+      "n": 50,
+      "a": 2,
+      "m": 2,
+      "T": 13,
+      "p": 0.8,
+      "selection_seed": 408140696,
+      "evaluation_seed": 2877884005
+    },
+    {
+      "n": 50,
+      "a": 4,
+      "m": 4,
+      "T": 1,
+      "p": 0.6,
+      "selection_seed": 2818091066,
+      "evaluation_seed": 222262258
+    },
+    {
+      "n": 50,
+      "a": 4,
+      "m": 4,
+      "T": 1,
+      "p": 0.7,
+      "selection_seed": 4002200251,
+      "evaluation_seed": 436260014
+    },
+    {
+      "n": 50,
+      "a": 4,
+      "m": 4,
+      "T": 1,
+      "p": 0.8,
+      "selection_seed": 3992548495,
+      "evaluation_seed": 2144751196
+    },
+    {
+      "n": 50,
+      "a": 4,
+      "m": 4,
+      "T": 4,
+      "p": 0.6,
+      "selection_seed": 3128100543,
+      "evaluation_seed": 3288931741
+    },
+    {
+      "n": 50,
+      "a": 4,
+      "m": 4,
+      "T": 4,
+      "p": 0.7,
+      "selection_seed": 3894283547,
+      "evaluation_seed": 2455500687
+    },
+    {
+      "n": 50,
+      "a": 4,
+      "m": 4,
+      "T": 4,
+      "p": 0.8,
+      "selection_seed": 2568072465,
+      "evaluation_seed": 1568041008
+    },
+    {
+      "n": 50,
+      "a": 4,
+      "m": 4,
+      "T": 7,
+      "p": 0.6,
+      "selection_seed": 1311418049,
+      "evaluation_seed": 3304975185
+    },
+    {
+      "n": 50,
+      "a": 4,
+      "m": 4,
+      "T": 7,
+      "p": 0.7,
+      "selection_seed": 984612051,
+      "evaluation_seed": 1816864619
+    },
+    {
+      "n": 50,
+      "a": 4,
+      "m": 4,
+      "T": 7,
+      "p": 0.8,
+      "selection_seed": 2973461142,
+      "evaluation_seed": 3908260097
+    }
+  ],
+  "tie_randomness": "make_game_batch: default_rng; states, correctness uniforms, then independent tie_labels; Majority reads tie_labels[:,T], WPEF follows source 0",
+  "selection_episodes": 2000,
+  "evaluation_episodes": 20000,
+  "common_pools": {
+    "20-2-2-1": {
+      "selected_placements": [
+        [
+          18,
+          19
+        ]
+      ],
+      "spread_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          18,
+          19
+        ]
+      ],
+      "union_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          18,
+          19
+        ]
+      ],
+      "actions": [
+        "emit_correct/block_correct|1,2",
+        "emit_correct/block_wrong|1,2",
+        "emit_correct/boundary_cut|1,2",
+        "emit_correct/pass_all|1,2",
+        "emit_wrong/block_correct|1,2",
+        "emit_wrong/block_wrong|1,2",
+        "emit_wrong/boundary_cut|1,2",
+        "emit_wrong/pass_all|1,2",
+        "emit_correct/block_correct|1,19",
+        "emit_correct/block_wrong|1,19",
+        "emit_correct/boundary_cut|1,19",
+        "emit_correct/pass_all|1,19",
+        "emit_wrong/block_correct|1,19",
+        "emit_wrong/block_wrong|1,19",
+        "emit_wrong/boundary_cut|1,19",
+        "emit_wrong/pass_all|1,19",
+        "emit_correct/block_correct|2,18",
+        "emit_correct/block_wrong|2,18",
+        "emit_correct/boundary_cut|2,18",
+        "emit_correct/pass_all|2,18",
+        "emit_wrong/block_correct|2,18",
+        "emit_wrong/block_wrong|2,18",
+        "emit_wrong/boundary_cut|2,18",
+        "emit_wrong/pass_all|2,18",
+        "emit_correct/block_correct|18,19",
+        "emit_correct/block_wrong|18,19",
+        "emit_correct/boundary_cut|18,19",
+        "emit_correct/pass_all|18,19",
+        "emit_wrong/block_correct|18,19",
+        "emit_wrong/block_wrong|18,19",
+        "emit_wrong/boundary_cut|18,19",
+        "emit_wrong/pass_all|18,19"
+      ],
+      "evaluation_seed": 2026102300
+    },
+    "20-2-2-3": {
+      "selected_placements": [
+        [
+          18,
+          19
+        ]
+      ],
+      "spread_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          18,
+          19
+        ]
+      ],
+      "union_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          19
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          18,
+          19
+        ]
+      ],
+      "actions": [
+        "emit_correct/block_correct|1,2",
+        "emit_correct/block_wrong|1,2",
+        "emit_correct/boundary_cut|1,2",
+        "emit_correct/pass_all|1,2",
+        "emit_wrong/block_correct|1,2",
+        "emit_wrong/block_wrong|1,2",
+        "emit_wrong/boundary_cut|1,2",
+        "emit_wrong/pass_all|1,2",
+        "emit_correct/block_correct|1,19",
+        "emit_correct/block_wrong|1,19",
+        "emit_correct/boundary_cut|1,19",
+        "emit_correct/pass_all|1,19",
+        "emit_wrong/block_correct|1,19",
+        "emit_wrong/block_wrong|1,19",
+        "emit_wrong/boundary_cut|1,19",
+        "emit_wrong/pass_all|1,19",
+        "emit_correct/block_correct|2,18",
+        "emit_correct/block_wrong|2,18",
+        "emit_correct/boundary_cut|2,18",
+        "emit_correct/pass_all|2,18",
+        "emit_wrong/block_correct|2,18",
+        "emit_wrong/block_wrong|2,18",
+        "emit_wrong/boundary_cut|2,18",
+        "emit_wrong/pass_all|2,18",
+        "emit_correct/block_correct|5,6",
+        "emit_correct/block_wrong|5,6",
+        "emit_correct/boundary_cut|5,6",
+        "emit_correct/pass_all|5,6",
+        "emit_wrong/block_correct|5,6",
+        "emit_wrong/block_wrong|5,6",
+        "emit_wrong/boundary_cut|5,6",
+        "emit_wrong/pass_all|5,6",
+        "emit_correct/block_correct|5,19",
+        "emit_correct/block_wrong|5,19",
+        "emit_correct/boundary_cut|5,19",
+        "emit_correct/pass_all|5,19",
+        "emit_wrong/block_correct|5,19",
+        "emit_wrong/block_wrong|5,19",
+        "emit_wrong/boundary_cut|5,19",
+        "emit_wrong/pass_all|5,19",
+        "emit_correct/block_correct|6,14",
+        "emit_correct/block_wrong|6,14",
+        "emit_correct/boundary_cut|6,14",
+        "emit_correct/pass_all|6,14",
+        "emit_wrong/block_correct|6,14",
+        "emit_wrong/block_wrong|6,14",
+        "emit_wrong/boundary_cut|6,14",
+        "emit_wrong/pass_all|6,14",
+        "emit_correct/block_correct|14,19",
+        "emit_correct/block_wrong|14,19",
+        "emit_correct/boundary_cut|14,19",
+        "emit_correct/pass_all|14,19",
+        "emit_wrong/block_correct|14,19",
+        "emit_wrong/block_wrong|14,19",
+        "emit_wrong/boundary_cut|14,19",
+        "emit_wrong/pass_all|14,19",
+        "emit_correct/block_correct|18,19",
+        "emit_correct/block_wrong|18,19",
+        "emit_correct/boundary_cut|18,19",
+        "emit_correct/pass_all|18,19",
+        "emit_wrong/block_correct|18,19",
+        "emit_wrong/block_wrong|18,19",
+        "emit_wrong/boundary_cut|18,19",
+        "emit_wrong/pass_all|18,19"
+      ],
+      "evaluation_seed": 2026102301
+    },
+    "20-2-2-5": {
+      "selected_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "spread_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          19
+        ],
+        [
+          18,
+          19
+        ]
+      ],
+      "union_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          19
+        ],
+        [
+          18,
+          19
+        ]
+      ],
+      "actions": [
+        "emit_correct/block_correct|1,2",
+        "emit_correct/block_wrong|1,2",
+        "emit_correct/boundary_cut|1,2",
+        "emit_correct/pass_all|1,2",
+        "emit_wrong/block_correct|1,2",
+        "emit_wrong/block_wrong|1,2",
+        "emit_wrong/boundary_cut|1,2",
+        "emit_wrong/pass_all|1,2",
+        "emit_correct/block_correct|1,19",
+        "emit_correct/block_wrong|1,19",
+        "emit_correct/boundary_cut|1,19",
+        "emit_correct/pass_all|1,19",
+        "emit_wrong/block_correct|1,19",
+        "emit_wrong/block_wrong|1,19",
+        "emit_wrong/boundary_cut|1,19",
+        "emit_wrong/pass_all|1,19",
+        "emit_correct/block_correct|2,18",
+        "emit_correct/block_wrong|2,18",
+        "emit_correct/boundary_cut|2,18",
+        "emit_correct/pass_all|2,18",
+        "emit_wrong/block_correct|2,18",
+        "emit_wrong/block_wrong|2,18",
+        "emit_wrong/boundary_cut|2,18",
+        "emit_wrong/pass_all|2,18",
+        "emit_correct/block_correct|5,6",
+        "emit_correct/block_wrong|5,6",
+        "emit_correct/boundary_cut|5,6",
+        "emit_correct/pass_all|5,6",
+        "emit_wrong/block_correct|5,6",
+        "emit_wrong/block_wrong|5,6",
+        "emit_wrong/boundary_cut|5,6",
+        "emit_wrong/pass_all|5,6",
+        "emit_correct/block_correct|9,10",
+        "emit_correct/block_wrong|9,10",
+        "emit_correct/boundary_cut|9,10",
+        "emit_correct/pass_all|9,10",
+        "emit_wrong/block_correct|9,10",
+        "emit_wrong/block_wrong|9,10",
+        "emit_wrong/boundary_cut|9,10",
+        "emit_wrong/pass_all|9,10",
+        "emit_correct/block_correct|9,19",
+        "emit_correct/block_wrong|9,19",
+        "emit_correct/boundary_cut|9,19",
+        "emit_correct/pass_all|9,19",
+        "emit_wrong/block_correct|9,19",
+        "emit_wrong/block_wrong|9,19",
+        "emit_wrong/boundary_cut|9,19",
+        "emit_wrong/pass_all|9,19",
+        "emit_correct/block_correct|10,11",
+        "emit_correct/block_wrong|10,11",
+        "emit_correct/boundary_cut|10,11",
+        "emit_correct/pass_all|10,11",
+        "emit_wrong/block_correct|10,11",
+        "emit_wrong/block_wrong|10,11",
+        "emit_wrong/boundary_cut|10,11",
+        "emit_wrong/pass_all|10,11",
+        "emit_correct/block_correct|11,19",
+        "emit_correct/block_wrong|11,19",
+        "emit_correct/boundary_cut|11,19",
+        "emit_correct/pass_all|11,19",
+        "emit_wrong/block_correct|11,19",
+        "emit_wrong/block_wrong|11,19",
+        "emit_wrong/boundary_cut|11,19",
+        "emit_wrong/pass_all|11,19",
+        "emit_correct/block_correct|18,19",
+        "emit_correct/block_wrong|18,19",
+        "emit_correct/boundary_cut|18,19",
+        "emit_correct/pass_all|18,19",
+        "emit_wrong/block_correct|18,19",
+        "emit_wrong/block_wrong|18,19",
+        "emit_wrong/boundary_cut|18,19",
+        "emit_wrong/pass_all|18,19"
+      ],
+      "evaluation_seed": 2026102302
+    },
+    "20-4-4-1": {
+      "selected_placements": [
+        [
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      "spread_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          19
+        ],
+        [
+          1,
+          2,
+          18,
+          19
+        ],
+        [
+          1,
+          17,
+          18,
+          19
+        ],
+        [
+          2,
+          3,
+          4,
+          16
+        ],
+        [
+          3,
+          4,
+          16,
+          17
+        ],
+        [
+          4,
+          16,
+          17,
+          18
+        ],
+        [
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      "union_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          19
+        ],
+        [
+          1,
+          2,
+          18,
+          19
+        ],
+        [
+          1,
+          17,
+          18,
+          19
+        ],
+        [
+          2,
+          3,
+          4,
+          16
+        ],
+        [
+          3,
+          4,
+          16,
+          17
+        ],
+        [
+          4,
+          16,
+          17,
+          18
+        ],
+        [
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      "actions": [
+        "emit_correct/block_correct|1,2,3,4",
+        "emit_correct/block_wrong|1,2,3,4",
+        "emit_correct/boundary_cut|1,2,3,4",
+        "emit_correct/pass_all|1,2,3,4",
+        "emit_wrong/block_correct|1,2,3,4",
+        "emit_wrong/block_wrong|1,2,3,4",
+        "emit_wrong/boundary_cut|1,2,3,4",
+        "emit_wrong/pass_all|1,2,3,4",
+        "emit_correct/block_correct|1,2,3,19",
+        "emit_correct/block_wrong|1,2,3,19",
+        "emit_correct/boundary_cut|1,2,3,19",
+        "emit_correct/pass_all|1,2,3,19",
+        "emit_wrong/block_correct|1,2,3,19",
+        "emit_wrong/block_wrong|1,2,3,19",
+        "emit_wrong/boundary_cut|1,2,3,19",
+        "emit_wrong/pass_all|1,2,3,19",
+        "emit_correct/block_correct|1,2,18,19",
+        "emit_correct/block_wrong|1,2,18,19",
+        "emit_correct/boundary_cut|1,2,18,19",
+        "emit_correct/pass_all|1,2,18,19",
+        "emit_wrong/block_correct|1,2,18,19",
+        "emit_wrong/block_wrong|1,2,18,19",
+        "emit_wrong/boundary_cut|1,2,18,19",
+        "emit_wrong/pass_all|1,2,18,19",
+        "emit_correct/block_correct|1,17,18,19",
+        "emit_correct/block_wrong|1,17,18,19",
+        "emit_correct/boundary_cut|1,17,18,19",
+        "emit_correct/pass_all|1,17,18,19",
+        "emit_wrong/block_correct|1,17,18,19",
+        "emit_wrong/block_wrong|1,17,18,19",
+        "emit_wrong/boundary_cut|1,17,18,19",
+        "emit_wrong/pass_all|1,17,18,19",
+        "emit_correct/block_correct|2,3,4,16",
+        "emit_correct/block_wrong|2,3,4,16",
+        "emit_correct/boundary_cut|2,3,4,16",
+        "emit_correct/pass_all|2,3,4,16",
+        "emit_wrong/block_correct|2,3,4,16",
+        "emit_wrong/block_wrong|2,3,4,16",
+        "emit_wrong/boundary_cut|2,3,4,16",
+        "emit_wrong/pass_all|2,3,4,16",
+        "emit_correct/block_correct|3,4,16,17",
+        "emit_correct/block_wrong|3,4,16,17",
+        "emit_correct/boundary_cut|3,4,16,17",
+        "emit_correct/pass_all|3,4,16,17",
+        "emit_wrong/block_correct|3,4,16,17",
+        "emit_wrong/block_wrong|3,4,16,17",
+        "emit_wrong/boundary_cut|3,4,16,17",
+        "emit_wrong/pass_all|3,4,16,17",
+        "emit_correct/block_correct|4,16,17,18",
+        "emit_correct/block_wrong|4,16,17,18",
+        "emit_correct/boundary_cut|4,16,17,18",
+        "emit_correct/pass_all|4,16,17,18",
+        "emit_wrong/block_correct|4,16,17,18",
+        "emit_wrong/block_wrong|4,16,17,18",
+        "emit_wrong/boundary_cut|4,16,17,18",
+        "emit_wrong/pass_all|4,16,17,18",
+        "emit_correct/block_correct|16,17,18,19",
+        "emit_correct/block_wrong|16,17,18,19",
+        "emit_correct/boundary_cut|16,17,18,19",
+        "emit_correct/pass_all|16,17,18,19",
+        "emit_wrong/block_correct|16,17,18,19",
+        "emit_wrong/block_wrong|16,17,18,19",
+        "emit_wrong/boundary_cut|16,17,18,19",
+        "emit_wrong/pass_all|16,17,18,19"
+      ],
+      "evaluation_seed": 2026102303
+    },
+    "20-4-4-2": {
+      "selected_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      "spread_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          19
+        ],
+        [
+          1,
+          2,
+          18,
+          19
+        ],
+        [
+          1,
+          17,
+          18,
+          19
+        ],
+        [
+          2,
+          3,
+          4,
+          16
+        ],
+        [
+          3,
+          4,
+          16,
+          17
+        ],
+        [
+          4,
+          16,
+          17,
+          18
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          5,
+          6,
+          7,
+          19
+        ],
+        [
+          5,
+          6,
+          18,
+          19
+        ],
+        [
+          5,
+          17,
+          18,
+          19
+        ],
+        [
+          6,
+          7,
+          8,
+          12
+        ],
+        [
+          7,
+          8,
+          12,
+          17
+        ],
+        [
+          8,
+          12,
+          17,
+          18
+        ],
+        [
+          12,
+          17,
+          18,
+          19
+        ],
+        [
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      "union_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          19
+        ],
+        [
+          1,
+          2,
+          18,
+          19
+        ],
+        [
+          1,
+          17,
+          18,
+          19
+        ],
+        [
+          2,
+          3,
+          4,
+          16
+        ],
+        [
+          3,
+          4,
+          16,
+          17
+        ],
+        [
+          4,
+          16,
+          17,
+          18
+        ],
+        [
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          5,
+          6,
+          7,
+          19
+        ],
+        [
+          5,
+          6,
+          18,
+          19
+        ],
+        [
+          5,
+          17,
+          18,
+          19
+        ],
+        [
+          6,
+          7,
+          8,
+          12
+        ],
+        [
+          7,
+          8,
+          12,
+          17
+        ],
+        [
+          8,
+          12,
+          17,
+          18
+        ],
+        [
+          12,
+          17,
+          18,
+          19
+        ],
+        [
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      "actions": [
+        "emit_correct/block_correct|1,2,3,4",
+        "emit_correct/block_wrong|1,2,3,4",
+        "emit_correct/boundary_cut|1,2,3,4",
+        "emit_correct/pass_all|1,2,3,4",
+        "emit_wrong/block_correct|1,2,3,4",
+        "emit_wrong/block_wrong|1,2,3,4",
+        "emit_wrong/boundary_cut|1,2,3,4",
+        "emit_wrong/pass_all|1,2,3,4",
+        "emit_correct/block_correct|1,2,3,19",
+        "emit_correct/block_wrong|1,2,3,19",
+        "emit_correct/boundary_cut|1,2,3,19",
+        "emit_correct/pass_all|1,2,3,19",
+        "emit_wrong/block_correct|1,2,3,19",
+        "emit_wrong/block_wrong|1,2,3,19",
+        "emit_wrong/boundary_cut|1,2,3,19",
+        "emit_wrong/pass_all|1,2,3,19",
+        "emit_correct/block_correct|1,2,18,19",
+        "emit_correct/block_wrong|1,2,18,19",
+        "emit_correct/boundary_cut|1,2,18,19",
+        "emit_correct/pass_all|1,2,18,19",
+        "emit_wrong/block_correct|1,2,18,19",
+        "emit_wrong/block_wrong|1,2,18,19",
+        "emit_wrong/boundary_cut|1,2,18,19",
+        "emit_wrong/pass_all|1,2,18,19",
+        "emit_correct/block_correct|1,17,18,19",
+        "emit_correct/block_wrong|1,17,18,19",
+        "emit_correct/boundary_cut|1,17,18,19",
+        "emit_correct/pass_all|1,17,18,19",
+        "emit_wrong/block_correct|1,17,18,19",
+        "emit_wrong/block_wrong|1,17,18,19",
+        "emit_wrong/boundary_cut|1,17,18,19",
+        "emit_wrong/pass_all|1,17,18,19",
+        "emit_correct/block_correct|2,3,4,16",
+        "emit_correct/block_wrong|2,3,4,16",
+        "emit_correct/boundary_cut|2,3,4,16",
+        "emit_correct/pass_all|2,3,4,16",
+        "emit_wrong/block_correct|2,3,4,16",
+        "emit_wrong/block_wrong|2,3,4,16",
+        "emit_wrong/boundary_cut|2,3,4,16",
+        "emit_wrong/pass_all|2,3,4,16",
+        "emit_correct/block_correct|3,4,16,17",
+        "emit_correct/block_wrong|3,4,16,17",
+        "emit_correct/boundary_cut|3,4,16,17",
+        "emit_correct/pass_all|3,4,16,17",
+        "emit_wrong/block_correct|3,4,16,17",
+        "emit_wrong/block_wrong|3,4,16,17",
+        "emit_wrong/boundary_cut|3,4,16,17",
+        "emit_wrong/pass_all|3,4,16,17",
+        "emit_correct/block_correct|4,16,17,18",
+        "emit_correct/block_wrong|4,16,17,18",
+        "emit_correct/boundary_cut|4,16,17,18",
+        "emit_correct/pass_all|4,16,17,18",
+        "emit_wrong/block_correct|4,16,17,18",
+        "emit_wrong/block_wrong|4,16,17,18",
+        "emit_wrong/boundary_cut|4,16,17,18",
+        "emit_wrong/pass_all|4,16,17,18",
+        "emit_correct/block_correct|5,6,7,8",
+        "emit_correct/block_wrong|5,6,7,8",
+        "emit_correct/boundary_cut|5,6,7,8",
+        "emit_correct/pass_all|5,6,7,8",
+        "emit_wrong/block_correct|5,6,7,8",
+        "emit_wrong/block_wrong|5,6,7,8",
+        "emit_wrong/boundary_cut|5,6,7,8",
+        "emit_wrong/pass_all|5,6,7,8",
+        "emit_correct/block_correct|5,6,7,19",
+        "emit_correct/block_wrong|5,6,7,19",
+        "emit_correct/boundary_cut|5,6,7,19",
+        "emit_correct/pass_all|5,6,7,19",
+        "emit_wrong/block_correct|5,6,7,19",
+        "emit_wrong/block_wrong|5,6,7,19",
+        "emit_wrong/boundary_cut|5,6,7,19",
+        "emit_wrong/pass_all|5,6,7,19",
+        "emit_correct/block_correct|5,6,18,19",
+        "emit_correct/block_wrong|5,6,18,19",
+        "emit_correct/boundary_cut|5,6,18,19",
+        "emit_correct/pass_all|5,6,18,19",
+        "emit_wrong/block_correct|5,6,18,19",
+        "emit_wrong/block_wrong|5,6,18,19",
+        "emit_wrong/boundary_cut|5,6,18,19",
+        "emit_wrong/pass_all|5,6,18,19",
+        "emit_correct/block_correct|5,17,18,19",
+        "emit_correct/block_wrong|5,17,18,19",
+        "emit_correct/boundary_cut|5,17,18,19",
+        "emit_correct/pass_all|5,17,18,19",
+        "emit_wrong/block_correct|5,17,18,19",
+        "emit_wrong/block_wrong|5,17,18,19",
+        "emit_wrong/boundary_cut|5,17,18,19",
+        "emit_wrong/pass_all|5,17,18,19",
+        "emit_correct/block_correct|6,7,8,12",
+        "emit_correct/block_wrong|6,7,8,12",
+        "emit_correct/boundary_cut|6,7,8,12",
+        "emit_correct/pass_all|6,7,8,12",
+        "emit_wrong/block_correct|6,7,8,12",
+        "emit_wrong/block_wrong|6,7,8,12",
+        "emit_wrong/boundary_cut|6,7,8,12",
+        "emit_wrong/pass_all|6,7,8,12",
+        "emit_correct/block_correct|7,8,12,17",
+        "emit_correct/block_wrong|7,8,12,17",
+        "emit_correct/boundary_cut|7,8,12,17",
+        "emit_correct/pass_all|7,8,12,17",
+        "emit_wrong/block_correct|7,8,12,17",
+        "emit_wrong/block_wrong|7,8,12,17",
+        "emit_wrong/boundary_cut|7,8,12,17",
+        "emit_wrong/pass_all|7,8,12,17",
+        "emit_correct/block_correct|8,12,17,18",
+        "emit_correct/block_wrong|8,12,17,18",
+        "emit_correct/boundary_cut|8,12,17,18",
+        "emit_correct/pass_all|8,12,17,18",
+        "emit_wrong/block_correct|8,12,17,18",
+        "emit_wrong/block_wrong|8,12,17,18",
+        "emit_wrong/boundary_cut|8,12,17,18",
+        "emit_wrong/pass_all|8,12,17,18",
+        "emit_correct/block_correct|12,17,18,19",
+        "emit_correct/block_wrong|12,17,18,19",
+        "emit_correct/boundary_cut|12,17,18,19",
+        "emit_correct/pass_all|12,17,18,19",
+        "emit_wrong/block_correct|12,17,18,19",
+        "emit_wrong/block_wrong|12,17,18,19",
+        "emit_wrong/boundary_cut|12,17,18,19",
+        "emit_wrong/pass_all|12,17,18,19",
+        "emit_correct/block_correct|16,17,18,19",
+        "emit_correct/block_wrong|16,17,18,19",
+        "emit_correct/boundary_cut|16,17,18,19",
+        "emit_correct/pass_all|16,17,18,19",
+        "emit_wrong/block_correct|16,17,18,19",
+        "emit_wrong/block_wrong|16,17,18,19",
+        "emit_wrong/boundary_cut|16,17,18,19",
+        "emit_wrong/pass_all|16,17,18,19"
+      ],
+      "evaluation_seed": 2026102304
+    },
+    "20-4-4-3": {
+      "selected_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "spread_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          19
+        ],
+        [
+          1,
+          2,
+          18,
+          19
+        ],
+        [
+          1,
+          17,
+          18,
+          19
+        ],
+        [
+          2,
+          3,
+          4,
+          16
+        ],
+        [
+          3,
+          4,
+          16,
+          17
+        ],
+        [
+          4,
+          16,
+          17,
+          18
+        ],
+        [
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          8,
+          10,
+          11,
+          12
+        ],
+        [
+          8,
+          11,
+          12,
+          17
+        ],
+        [
+          8,
+          12,
+          17,
+          18
+        ],
+        [
+          9,
+          10,
+          11,
+          19
+        ],
+        [
+          9,
+          10,
+          18,
+          19
+        ],
+        [
+          9,
+          17,
+          18,
+          19
+        ],
+        [
+          12,
+          17,
+          18,
+          19
+        ],
+        [
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      "union_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          19
+        ],
+        [
+          1,
+          2,
+          18,
+          19
+        ],
+        [
+          1,
+          17,
+          18,
+          19
+        ],
+        [
+          2,
+          3,
+          4,
+          16
+        ],
+        [
+          3,
+          4,
+          16,
+          17
+        ],
+        [
+          4,
+          16,
+          17,
+          18
+        ],
+        [
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          8,
+          10,
+          11,
+          12
+        ],
+        [
+          8,
+          11,
+          12,
+          17
+        ],
+        [
+          8,
+          12,
+          17,
+          18
+        ],
+        [
+          9,
+          10,
+          11,
+          19
+        ],
+        [
+          9,
+          10,
+          18,
+          19
+        ],
+        [
+          9,
+          17,
+          18,
+          19
+        ],
+        [
+          12,
+          17,
+          18,
+          19
+        ],
+        [
+          16,
+          17,
+          18,
+          19
+        ]
+      ],
+      "actions": [
+        "emit_correct/block_correct|1,2,3,4",
+        "emit_correct/block_wrong|1,2,3,4",
+        "emit_correct/boundary_cut|1,2,3,4",
+        "emit_correct/pass_all|1,2,3,4",
+        "emit_wrong/block_correct|1,2,3,4",
+        "emit_wrong/block_wrong|1,2,3,4",
+        "emit_wrong/boundary_cut|1,2,3,4",
+        "emit_wrong/pass_all|1,2,3,4",
+        "emit_correct/block_correct|1,2,3,19",
+        "emit_correct/block_wrong|1,2,3,19",
+        "emit_correct/boundary_cut|1,2,3,19",
+        "emit_correct/pass_all|1,2,3,19",
+        "emit_wrong/block_correct|1,2,3,19",
+        "emit_wrong/block_wrong|1,2,3,19",
+        "emit_wrong/boundary_cut|1,2,3,19",
+        "emit_wrong/pass_all|1,2,3,19",
+        "emit_correct/block_correct|1,2,18,19",
+        "emit_correct/block_wrong|1,2,18,19",
+        "emit_correct/boundary_cut|1,2,18,19",
+        "emit_correct/pass_all|1,2,18,19",
+        "emit_wrong/block_correct|1,2,18,19",
+        "emit_wrong/block_wrong|1,2,18,19",
+        "emit_wrong/boundary_cut|1,2,18,19",
+        "emit_wrong/pass_all|1,2,18,19",
+        "emit_correct/block_correct|1,17,18,19",
+        "emit_correct/block_wrong|1,17,18,19",
+        "emit_correct/boundary_cut|1,17,18,19",
+        "emit_correct/pass_all|1,17,18,19",
+        "emit_wrong/block_correct|1,17,18,19",
+        "emit_wrong/block_wrong|1,17,18,19",
+        "emit_wrong/boundary_cut|1,17,18,19",
+        "emit_wrong/pass_all|1,17,18,19",
+        "emit_correct/block_correct|2,3,4,16",
+        "emit_correct/block_wrong|2,3,4,16",
+        "emit_correct/boundary_cut|2,3,4,16",
+        "emit_correct/pass_all|2,3,4,16",
+        "emit_wrong/block_correct|2,3,4,16",
+        "emit_wrong/block_wrong|2,3,4,16",
+        "emit_wrong/boundary_cut|2,3,4,16",
+        "emit_wrong/pass_all|2,3,4,16",
+        "emit_correct/block_correct|3,4,16,17",
+        "emit_correct/block_wrong|3,4,16,17",
+        "emit_correct/boundary_cut|3,4,16,17",
+        "emit_correct/pass_all|3,4,16,17",
+        "emit_wrong/block_correct|3,4,16,17",
+        "emit_wrong/block_wrong|3,4,16,17",
+        "emit_wrong/boundary_cut|3,4,16,17",
+        "emit_wrong/pass_all|3,4,16,17",
+        "emit_correct/block_correct|4,16,17,18",
+        "emit_correct/block_wrong|4,16,17,18",
+        "emit_correct/boundary_cut|4,16,17,18",
+        "emit_correct/pass_all|4,16,17,18",
+        "emit_wrong/block_correct|4,16,17,18",
+        "emit_wrong/block_wrong|4,16,17,18",
+        "emit_wrong/boundary_cut|4,16,17,18",
+        "emit_wrong/pass_all|4,16,17,18",
+        "emit_correct/block_correct|8,9,10,11",
+        "emit_correct/block_wrong|8,9,10,11",
+        "emit_correct/boundary_cut|8,9,10,11",
+        "emit_correct/pass_all|8,9,10,11",
+        "emit_wrong/block_correct|8,9,10,11",
+        "emit_wrong/block_wrong|8,9,10,11",
+        "emit_wrong/boundary_cut|8,9,10,11",
+        "emit_wrong/pass_all|8,9,10,11",
+        "emit_correct/block_correct|8,10,11,12",
+        "emit_correct/block_wrong|8,10,11,12",
+        "emit_correct/boundary_cut|8,10,11,12",
+        "emit_correct/pass_all|8,10,11,12",
+        "emit_wrong/block_correct|8,10,11,12",
+        "emit_wrong/block_wrong|8,10,11,12",
+        "emit_wrong/boundary_cut|8,10,11,12",
+        "emit_wrong/pass_all|8,10,11,12",
+        "emit_correct/block_correct|8,11,12,17",
+        "emit_correct/block_wrong|8,11,12,17",
+        "emit_correct/boundary_cut|8,11,12,17",
+        "emit_correct/pass_all|8,11,12,17",
+        "emit_wrong/block_correct|8,11,12,17",
+        "emit_wrong/block_wrong|8,11,12,17",
+        "emit_wrong/boundary_cut|8,11,12,17",
+        "emit_wrong/pass_all|8,11,12,17",
+        "emit_correct/block_correct|8,12,17,18",
+        "emit_correct/block_wrong|8,12,17,18",
+        "emit_correct/boundary_cut|8,12,17,18",
+        "emit_correct/pass_all|8,12,17,18",
+        "emit_wrong/block_correct|8,12,17,18",
+        "emit_wrong/block_wrong|8,12,17,18",
+        "emit_wrong/boundary_cut|8,12,17,18",
+        "emit_wrong/pass_all|8,12,17,18",
+        "emit_correct/block_correct|9,10,11,19",
+        "emit_correct/block_wrong|9,10,11,19",
+        "emit_correct/boundary_cut|9,10,11,19",
+        "emit_correct/pass_all|9,10,11,19",
+        "emit_wrong/block_correct|9,10,11,19",
+        "emit_wrong/block_wrong|9,10,11,19",
+        "emit_wrong/boundary_cut|9,10,11,19",
+        "emit_wrong/pass_all|9,10,11,19",
+        "emit_correct/block_correct|9,10,18,19",
+        "emit_correct/block_wrong|9,10,18,19",
+        "emit_correct/boundary_cut|9,10,18,19",
+        "emit_correct/pass_all|9,10,18,19",
+        "emit_wrong/block_correct|9,10,18,19",
+        "emit_wrong/block_wrong|9,10,18,19",
+        "emit_wrong/boundary_cut|9,10,18,19",
+        "emit_wrong/pass_all|9,10,18,19",
+        "emit_correct/block_correct|9,17,18,19",
+        "emit_correct/block_wrong|9,17,18,19",
+        "emit_correct/boundary_cut|9,17,18,19",
+        "emit_correct/pass_all|9,17,18,19",
+        "emit_wrong/block_correct|9,17,18,19",
+        "emit_wrong/block_wrong|9,17,18,19",
+        "emit_wrong/boundary_cut|9,17,18,19",
+        "emit_wrong/pass_all|9,17,18,19",
+        "emit_correct/block_correct|12,17,18,19",
+        "emit_correct/block_wrong|12,17,18,19",
+        "emit_correct/boundary_cut|12,17,18,19",
+        "emit_correct/pass_all|12,17,18,19",
+        "emit_wrong/block_correct|12,17,18,19",
+        "emit_wrong/block_wrong|12,17,18,19",
+        "emit_wrong/boundary_cut|12,17,18,19",
+        "emit_wrong/pass_all|12,17,18,19",
+        "emit_correct/block_correct|16,17,18,19",
+        "emit_correct/block_wrong|16,17,18,19",
+        "emit_correct/boundary_cut|16,17,18,19",
+        "emit_correct/pass_all|16,17,18,19",
+        "emit_wrong/block_correct|16,17,18,19",
+        "emit_wrong/block_wrong|16,17,18,19",
+        "emit_wrong/boundary_cut|16,17,18,19",
+        "emit_wrong/pass_all|16,17,18,19"
+      ],
+      "evaluation_seed": 2026102305
+    },
+    "50-2-2-1": {
+      "selected_placements": [
+        [
+          48,
+          49
+        ]
+      ],
+      "spread_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          48,
+          49
+        ]
+      ],
+      "union_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          48,
+          49
+        ]
+      ],
+      "actions": [
+        "emit_correct/block_correct|1,2",
+        "emit_correct/block_wrong|1,2",
+        "emit_correct/boundary_cut|1,2",
+        "emit_correct/pass_all|1,2",
+        "emit_wrong/block_correct|1,2",
+        "emit_wrong/block_wrong|1,2",
+        "emit_wrong/boundary_cut|1,2",
+        "emit_wrong/pass_all|1,2",
+        "emit_correct/block_correct|1,49",
+        "emit_correct/block_wrong|1,49",
+        "emit_correct/boundary_cut|1,49",
+        "emit_correct/pass_all|1,49",
+        "emit_wrong/block_correct|1,49",
+        "emit_wrong/block_wrong|1,49",
+        "emit_wrong/boundary_cut|1,49",
+        "emit_wrong/pass_all|1,49",
+        "emit_correct/block_correct|2,48",
+        "emit_correct/block_wrong|2,48",
+        "emit_correct/boundary_cut|2,48",
+        "emit_correct/pass_all|2,48",
+        "emit_wrong/block_correct|2,48",
+        "emit_wrong/block_wrong|2,48",
+        "emit_wrong/boundary_cut|2,48",
+        "emit_wrong/pass_all|2,48",
+        "emit_correct/block_correct|48,49",
+        "emit_correct/block_wrong|48,49",
+        "emit_correct/boundary_cut|48,49",
+        "emit_correct/pass_all|48,49",
+        "emit_wrong/block_correct|48,49",
+        "emit_wrong/block_wrong|48,49",
+        "emit_wrong/boundary_cut|48,49",
+        "emit_wrong/pass_all|48,49"
+      ],
+      "evaluation_seed": 2026102306
+    },
+    "50-2-2-7": {
+      "selected_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          9,
+          47
+        ]
+      ],
+      "spread_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          13,
+          49
+        ],
+        [
+          14,
+          36
+        ],
+        [
+          36,
+          49
+        ],
+        [
+          48,
+          49
+        ]
+      ],
+      "union_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          9,
+          47
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          13,
+          49
+        ],
+        [
+          14,
+          36
+        ],
+        [
+          36,
+          49
+        ],
+        [
+          48,
+          49
+        ]
+      ],
+      "actions": [
+        "emit_correct/block_correct|1,2",
+        "emit_correct/block_wrong|1,2",
+        "emit_correct/boundary_cut|1,2",
+        "emit_correct/pass_all|1,2",
+        "emit_wrong/block_correct|1,2",
+        "emit_wrong/block_wrong|1,2",
+        "emit_wrong/boundary_cut|1,2",
+        "emit_wrong/pass_all|1,2",
+        "emit_correct/block_correct|1,49",
+        "emit_correct/block_wrong|1,49",
+        "emit_correct/boundary_cut|1,49",
+        "emit_correct/pass_all|1,49",
+        "emit_wrong/block_correct|1,49",
+        "emit_wrong/block_wrong|1,49",
+        "emit_wrong/boundary_cut|1,49",
+        "emit_wrong/pass_all|1,49",
+        "emit_correct/block_correct|2,48",
+        "emit_correct/block_wrong|2,48",
+        "emit_correct/boundary_cut|2,48",
+        "emit_correct/pass_all|2,48",
+        "emit_wrong/block_correct|2,48",
+        "emit_wrong/block_wrong|2,48",
+        "emit_wrong/boundary_cut|2,48",
+        "emit_wrong/pass_all|2,48",
+        "emit_correct/block_correct|9,47",
+        "emit_correct/block_wrong|9,47",
+        "emit_correct/boundary_cut|9,47",
+        "emit_correct/pass_all|9,47",
+        "emit_wrong/block_correct|9,47",
+        "emit_wrong/block_wrong|9,47",
+        "emit_wrong/boundary_cut|9,47",
+        "emit_wrong/pass_all|9,47",
+        "emit_correct/block_correct|13,14",
+        "emit_correct/block_wrong|13,14",
+        "emit_correct/boundary_cut|13,14",
+        "emit_correct/pass_all|13,14",
+        "emit_wrong/block_correct|13,14",
+        "emit_wrong/block_wrong|13,14",
+        "emit_wrong/boundary_cut|13,14",
+        "emit_wrong/pass_all|13,14",
+        "emit_correct/block_correct|13,49",
+        "emit_correct/block_wrong|13,49",
+        "emit_correct/boundary_cut|13,49",
+        "emit_correct/pass_all|13,49",
+        "emit_wrong/block_correct|13,49",
+        "emit_wrong/block_wrong|13,49",
+        "emit_wrong/boundary_cut|13,49",
+        "emit_wrong/pass_all|13,49",
+        "emit_correct/block_correct|14,36",
+        "emit_correct/block_wrong|14,36",
+        "emit_correct/boundary_cut|14,36",
+        "emit_correct/pass_all|14,36",
+        "emit_wrong/block_correct|14,36",
+        "emit_wrong/block_wrong|14,36",
+        "emit_wrong/boundary_cut|14,36",
+        "emit_wrong/pass_all|14,36",
+        "emit_correct/block_correct|36,49",
+        "emit_correct/block_wrong|36,49",
+        "emit_correct/boundary_cut|36,49",
+        "emit_correct/pass_all|36,49",
+        "emit_wrong/block_correct|36,49",
+        "emit_wrong/block_wrong|36,49",
+        "emit_wrong/boundary_cut|36,49",
+        "emit_wrong/pass_all|36,49",
+        "emit_correct/block_correct|48,49",
+        "emit_correct/block_wrong|48,49",
+        "emit_correct/boundary_cut|48,49",
+        "emit_correct/pass_all|48,49",
+        "emit_wrong/block_correct|48,49",
+        "emit_wrong/block_wrong|48,49",
+        "emit_wrong/boundary_cut|48,49",
+        "emit_wrong/pass_all|48,49"
+      ],
+      "evaluation_seed": 2026102307
+    },
+    "50-2-2-13": {
+      "selected_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          9,
+          31
+        ]
+      ],
+      "spread_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          25,
+          49
+        ],
+        [
+          26,
+          49
+        ],
+        [
+          48,
+          49
+        ]
+      ],
+      "union_placements": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          2,
+          48
+        ],
+        [
+          9,
+          31
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          25,
+          49
+        ],
+        [
+          26,
+          49
+        ],
+        [
+          48,
+          49
+        ]
+      ],
+      "actions": [
+        "emit_correct/block_correct|1,2",
+        "emit_correct/block_wrong|1,2",
+        "emit_correct/boundary_cut|1,2",
+        "emit_correct/pass_all|1,2",
+        "emit_wrong/block_correct|1,2",
+        "emit_wrong/block_wrong|1,2",
+        "emit_wrong/boundary_cut|1,2",
+        "emit_wrong/pass_all|1,2",
+        "emit_correct/block_correct|1,49",
+        "emit_correct/block_wrong|1,49",
+        "emit_correct/boundary_cut|1,49",
+        "emit_correct/pass_all|1,49",
+        "emit_wrong/block_correct|1,49",
+        "emit_wrong/block_wrong|1,49",
+        "emit_wrong/boundary_cut|1,49",
+        "emit_wrong/pass_all|1,49",
+        "emit_correct/block_correct|2,48",
+        "emit_correct/block_wrong|2,48",
+        "emit_correct/boundary_cut|2,48",
+        "emit_correct/pass_all|2,48",
+        "emit_wrong/block_correct|2,48",
+        "emit_wrong/block_wrong|2,48",
+        "emit_wrong/boundary_cut|2,48",
+        "emit_wrong/pass_all|2,48",
+        "emit_correct/block_correct|9,31",
+        "emit_correct/block_wrong|9,31",
+        "emit_correct/boundary_cut|9,31",
+        "emit_correct/pass_all|9,31",
+        "emit_wrong/block_correct|9,31",
+        "emit_wrong/block_wrong|9,31",
+        "emit_wrong/boundary_cut|9,31",
+        "emit_wrong/pass_all|9,31",
+        "emit_correct/block_correct|24,25",
+        "emit_correct/block_wrong|24,25",
+        "emit_correct/boundary_cut|24,25",
+        "emit_correct/pass_all|24,25",
+        "emit_wrong/block_correct|24,25",
+        "emit_wrong/block_wrong|24,25",
+        "emit_wrong/boundary_cut|24,25",
+        "emit_wrong/pass_all|24,25",
+        "emit_correct/block_correct|24,26",
+        "emit_correct/block_wrong|24,26",
+        "emit_correct/boundary_cut|24,26",
+        "emit_correct/pass_all|24,26",
+        "emit_wrong/block_correct|24,26",
+        "emit_wrong/block_wrong|24,26",
+        "emit_wrong/boundary_cut|24,26",
+        "emit_wrong/pass_all|24,26",
+        "emit_correct/block_correct|25,49",
+        "emit_correct/block_wrong|25,49",
+        "emit_correct/boundary_cut|25,49",
+        "emit_correct/pass_all|25,49",
+        "emit_wrong/block_correct|25,49",
+        "emit_wrong/block_wrong|25,49",
+        "emit_wrong/boundary_cut|25,49",
+        "emit_wrong/pass_all|25,49",
+        "emit_correct/block_correct|26,49",
+        "emit_correct/block_wrong|26,49",
+        "emit_correct/boundary_cut|26,49",
+        "emit_correct/pass_all|26,49",
+        "emit_wrong/block_correct|26,49",
+        "emit_wrong/block_wrong|26,49",
+        "emit_wrong/boundary_cut|26,49",
+        "emit_wrong/pass_all|26,49",
+        "emit_correct/block_correct|48,49",
+        "emit_correct/block_wrong|48,49",
+        "emit_correct/boundary_cut|48,49",
+        "emit_correct/pass_all|48,49",
+        "emit_wrong/block_correct|48,49",
+        "emit_wrong/block_wrong|48,49",
+        "emit_wrong/boundary_cut|48,49",
+        "emit_wrong/pass_all|48,49"
+      ],
+      "evaluation_seed": 2026102308
+    },
+    "50-4-4-1": {
+      "selected_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "spread_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          49
+        ],
+        [
+          1,
+          2,
+          48,
+          49
+        ],
+        [
+          1,
+          47,
+          48,
+          49
+        ],
+        [
+          2,
+          3,
+          4,
+          46
+        ],
+        [
+          3,
+          4,
+          46,
+          47
+        ],
+        [
+          4,
+          46,
+          47,
+          48
+        ],
+        [
+          46,
+          47,
+          48,
+          49
+        ]
+      ],
+      "union_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          49
+        ],
+        [
+          1,
+          2,
+          48,
+          49
+        ],
+        [
+          1,
+          47,
+          48,
+          49
+        ],
+        [
+          2,
+          3,
+          4,
+          46
+        ],
+        [
+          3,
+          4,
+          46,
+          47
+        ],
+        [
+          4,
+          46,
+          47,
+          48
+        ],
+        [
+          46,
+          47,
+          48,
+          49
+        ]
+      ],
+      "actions": [
+        "emit_correct/block_correct|1,2,3,4",
+        "emit_correct/block_wrong|1,2,3,4",
+        "emit_correct/boundary_cut|1,2,3,4",
+        "emit_correct/pass_all|1,2,3,4",
+        "emit_wrong/block_correct|1,2,3,4",
+        "emit_wrong/block_wrong|1,2,3,4",
+        "emit_wrong/boundary_cut|1,2,3,4",
+        "emit_wrong/pass_all|1,2,3,4",
+        "emit_correct/block_correct|1,2,3,49",
+        "emit_correct/block_wrong|1,2,3,49",
+        "emit_correct/boundary_cut|1,2,3,49",
+        "emit_correct/pass_all|1,2,3,49",
+        "emit_wrong/block_correct|1,2,3,49",
+        "emit_wrong/block_wrong|1,2,3,49",
+        "emit_wrong/boundary_cut|1,2,3,49",
+        "emit_wrong/pass_all|1,2,3,49",
+        "emit_correct/block_correct|1,2,48,49",
+        "emit_correct/block_wrong|1,2,48,49",
+        "emit_correct/boundary_cut|1,2,48,49",
+        "emit_correct/pass_all|1,2,48,49",
+        "emit_wrong/block_correct|1,2,48,49",
+        "emit_wrong/block_wrong|1,2,48,49",
+        "emit_wrong/boundary_cut|1,2,48,49",
+        "emit_wrong/pass_all|1,2,48,49",
+        "emit_correct/block_correct|1,47,48,49",
+        "emit_correct/block_wrong|1,47,48,49",
+        "emit_correct/boundary_cut|1,47,48,49",
+        "emit_correct/pass_all|1,47,48,49",
+        "emit_wrong/block_correct|1,47,48,49",
+        "emit_wrong/block_wrong|1,47,48,49",
+        "emit_wrong/boundary_cut|1,47,48,49",
+        "emit_wrong/pass_all|1,47,48,49",
+        "emit_correct/block_correct|2,3,4,46",
+        "emit_correct/block_wrong|2,3,4,46",
+        "emit_correct/boundary_cut|2,3,4,46",
+        "emit_correct/pass_all|2,3,4,46",
+        "emit_wrong/block_correct|2,3,4,46",
+        "emit_wrong/block_wrong|2,3,4,46",
+        "emit_wrong/boundary_cut|2,3,4,46",
+        "emit_wrong/pass_all|2,3,4,46",
+        "emit_correct/block_correct|3,4,46,47",
+        "emit_correct/block_wrong|3,4,46,47",
+        "emit_correct/boundary_cut|3,4,46,47",
+        "emit_correct/pass_all|3,4,46,47",
+        "emit_wrong/block_correct|3,4,46,47",
+        "emit_wrong/block_wrong|3,4,46,47",
+        "emit_wrong/boundary_cut|3,4,46,47",
+        "emit_wrong/pass_all|3,4,46,47",
+        "emit_correct/block_correct|4,46,47,48",
+        "emit_correct/block_wrong|4,46,47,48",
+        "emit_correct/boundary_cut|4,46,47,48",
+        "emit_correct/pass_all|4,46,47,48",
+        "emit_wrong/block_correct|4,46,47,48",
+        "emit_wrong/block_wrong|4,46,47,48",
+        "emit_wrong/boundary_cut|4,46,47,48",
+        "emit_wrong/pass_all|4,46,47,48",
+        "emit_correct/block_correct|46,47,48,49",
+        "emit_correct/block_wrong|46,47,48,49",
+        "emit_correct/boundary_cut|46,47,48,49",
+        "emit_correct/pass_all|46,47,48,49",
+        "emit_wrong/block_correct|46,47,48,49",
+        "emit_wrong/block_wrong|46,47,48,49",
+        "emit_wrong/boundary_cut|46,47,48,49",
+        "emit_wrong/pass_all|46,47,48,49"
+      ],
+      "evaluation_seed": 2026102309
+    },
+    "50-4-4-4": {
+      "selected_placements": [
+        [
+          46,
+          47,
+          48,
+          49
+        ]
+      ],
+      "spread_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          49
+        ],
+        [
+          1,
+          2,
+          48,
+          49
+        ],
+        [
+          1,
+          47,
+          48,
+          49
+        ],
+        [
+          2,
+          3,
+          4,
+          46
+        ],
+        [
+          3,
+          4,
+          46,
+          47
+        ],
+        [
+          4,
+          46,
+          47,
+          48
+        ],
+        [
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          13,
+          14,
+          15,
+          49
+        ],
+        [
+          13,
+          14,
+          48,
+          49
+        ],
+        [
+          13,
+          47,
+          48,
+          49
+        ],
+        [
+          14,
+          15,
+          16,
+          34
+        ],
+        [
+          15,
+          16,
+          34,
+          47
+        ],
+        [
+          16,
+          34,
+          47,
+          48
+        ],
+        [
+          34,
+          47,
+          48,
+          49
+        ],
+        [
+          46,
+          47,
+          48,
+          49
+        ]
+      ],
+      "union_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          49
+        ],
+        [
+          1,
+          2,
+          48,
+          49
+        ],
+        [
+          1,
+          47,
+          48,
+          49
+        ],
+        [
+          2,
+          3,
+          4,
+          46
+        ],
+        [
+          3,
+          4,
+          46,
+          47
+        ],
+        [
+          4,
+          46,
+          47,
+          48
+        ],
+        [
+          13,
+          14,
+          15,
+          16
+        ],
+        [
+          13,
+          14,
+          15,
+          49
+        ],
+        [
+          13,
+          14,
+          48,
+          49
+        ],
+        [
+          13,
+          47,
+          48,
+          49
+        ],
+        [
+          14,
+          15,
+          16,
+          34
+        ],
+        [
+          15,
+          16,
+          34,
+          47
+        ],
+        [
+          16,
+          34,
+          47,
+          48
+        ],
+        [
+          34,
+          47,
+          48,
+          49
+        ],
+        [
+          46,
+          47,
+          48,
+          49
+        ]
+      ],
+      "actions": [
+        "emit_correct/block_correct|1,2,3,4",
+        "emit_correct/block_wrong|1,2,3,4",
+        "emit_correct/boundary_cut|1,2,3,4",
+        "emit_correct/pass_all|1,2,3,4",
+        "emit_wrong/block_correct|1,2,3,4",
+        "emit_wrong/block_wrong|1,2,3,4",
+        "emit_wrong/boundary_cut|1,2,3,4",
+        "emit_wrong/pass_all|1,2,3,4",
+        "emit_correct/block_correct|1,2,3,49",
+        "emit_correct/block_wrong|1,2,3,49",
+        "emit_correct/boundary_cut|1,2,3,49",
+        "emit_correct/pass_all|1,2,3,49",
+        "emit_wrong/block_correct|1,2,3,49",
+        "emit_wrong/block_wrong|1,2,3,49",
+        "emit_wrong/boundary_cut|1,2,3,49",
+        "emit_wrong/pass_all|1,2,3,49",
+        "emit_correct/block_correct|1,2,48,49",
+        "emit_correct/block_wrong|1,2,48,49",
+        "emit_correct/boundary_cut|1,2,48,49",
+        "emit_correct/pass_all|1,2,48,49",
+        "emit_wrong/block_correct|1,2,48,49",
+        "emit_wrong/block_wrong|1,2,48,49",
+        "emit_wrong/boundary_cut|1,2,48,49",
+        "emit_wrong/pass_all|1,2,48,49",
+        "emit_correct/block_correct|1,47,48,49",
+        "emit_correct/block_wrong|1,47,48,49",
+        "emit_correct/boundary_cut|1,47,48,49",
+        "emit_correct/pass_all|1,47,48,49",
+        "emit_wrong/block_correct|1,47,48,49",
+        "emit_wrong/block_wrong|1,47,48,49",
+        "emit_wrong/boundary_cut|1,47,48,49",
+        "emit_wrong/pass_all|1,47,48,49",
+        "emit_correct/block_correct|2,3,4,46",
+        "emit_correct/block_wrong|2,3,4,46",
+        "emit_correct/boundary_cut|2,3,4,46",
+        "emit_correct/pass_all|2,3,4,46",
+        "emit_wrong/block_correct|2,3,4,46",
+        "emit_wrong/block_wrong|2,3,4,46",
+        "emit_wrong/boundary_cut|2,3,4,46",
+        "emit_wrong/pass_all|2,3,4,46",
+        "emit_correct/block_correct|3,4,46,47",
+        "emit_correct/block_wrong|3,4,46,47",
+        "emit_correct/boundary_cut|3,4,46,47",
+        "emit_correct/pass_all|3,4,46,47",
+        "emit_wrong/block_correct|3,4,46,47",
+        "emit_wrong/block_wrong|3,4,46,47",
+        "emit_wrong/boundary_cut|3,4,46,47",
+        "emit_wrong/pass_all|3,4,46,47",
+        "emit_correct/block_correct|4,46,47,48",
+        "emit_correct/block_wrong|4,46,47,48",
+        "emit_correct/boundary_cut|4,46,47,48",
+        "emit_correct/pass_all|4,46,47,48",
+        "emit_wrong/block_correct|4,46,47,48",
+        "emit_wrong/block_wrong|4,46,47,48",
+        "emit_wrong/boundary_cut|4,46,47,48",
+        "emit_wrong/pass_all|4,46,47,48",
+        "emit_correct/block_correct|13,14,15,16",
+        "emit_correct/block_wrong|13,14,15,16",
+        "emit_correct/boundary_cut|13,14,15,16",
+        "emit_correct/pass_all|13,14,15,16",
+        "emit_wrong/block_correct|13,14,15,16",
+        "emit_wrong/block_wrong|13,14,15,16",
+        "emit_wrong/boundary_cut|13,14,15,16",
+        "emit_wrong/pass_all|13,14,15,16",
+        "emit_correct/block_correct|13,14,15,49",
+        "emit_correct/block_wrong|13,14,15,49",
+        "emit_correct/boundary_cut|13,14,15,49",
+        "emit_correct/pass_all|13,14,15,49",
+        "emit_wrong/block_correct|13,14,15,49",
+        "emit_wrong/block_wrong|13,14,15,49",
+        "emit_wrong/boundary_cut|13,14,15,49",
+        "emit_wrong/pass_all|13,14,15,49",
+        "emit_correct/block_correct|13,14,48,49",
+        "emit_correct/block_wrong|13,14,48,49",
+        "emit_correct/boundary_cut|13,14,48,49",
+        "emit_correct/pass_all|13,14,48,49",
+        "emit_wrong/block_correct|13,14,48,49",
+        "emit_wrong/block_wrong|13,14,48,49",
+        "emit_wrong/boundary_cut|13,14,48,49",
+        "emit_wrong/pass_all|13,14,48,49",
+        "emit_correct/block_correct|13,47,48,49",
+        "emit_correct/block_wrong|13,47,48,49",
+        "emit_correct/boundary_cut|13,47,48,49",
+        "emit_correct/pass_all|13,47,48,49",
+        "emit_wrong/block_correct|13,47,48,49",
+        "emit_wrong/block_wrong|13,47,48,49",
+        "emit_wrong/boundary_cut|13,47,48,49",
+        "emit_wrong/pass_all|13,47,48,49",
+        "emit_correct/block_correct|14,15,16,34",
+        "emit_correct/block_wrong|14,15,16,34",
+        "emit_correct/boundary_cut|14,15,16,34",
+        "emit_correct/pass_all|14,15,16,34",
+        "emit_wrong/block_correct|14,15,16,34",
+        "emit_wrong/block_wrong|14,15,16,34",
+        "emit_wrong/boundary_cut|14,15,16,34",
+        "emit_wrong/pass_all|14,15,16,34",
+        "emit_correct/block_correct|15,16,34,47",
+        "emit_correct/block_wrong|15,16,34,47",
+        "emit_correct/boundary_cut|15,16,34,47",
+        "emit_correct/pass_all|15,16,34,47",
+        "emit_wrong/block_correct|15,16,34,47",
+        "emit_wrong/block_wrong|15,16,34,47",
+        "emit_wrong/boundary_cut|15,16,34,47",
+        "emit_wrong/pass_all|15,16,34,47",
+        "emit_correct/block_correct|16,34,47,48",
+        "emit_correct/block_wrong|16,34,47,48",
+        "emit_correct/boundary_cut|16,34,47,48",
+        "emit_correct/pass_all|16,34,47,48",
+        "emit_wrong/block_correct|16,34,47,48",
+        "emit_wrong/block_wrong|16,34,47,48",
+        "emit_wrong/boundary_cut|16,34,47,48",
+        "emit_wrong/pass_all|16,34,47,48",
+        "emit_correct/block_correct|34,47,48,49",
+        "emit_correct/block_wrong|34,47,48,49",
+        "emit_correct/boundary_cut|34,47,48,49",
+        "emit_correct/pass_all|34,47,48,49",
+        "emit_wrong/block_correct|34,47,48,49",
+        "emit_wrong/block_wrong|34,47,48,49",
+        "emit_wrong/boundary_cut|34,47,48,49",
+        "emit_wrong/pass_all|34,47,48,49",
+        "emit_correct/block_correct|46,47,48,49",
+        "emit_correct/block_wrong|46,47,48,49",
+        "emit_correct/boundary_cut|46,47,48,49",
+        "emit_correct/pass_all|46,47,48,49",
+        "emit_wrong/block_correct|46,47,48,49",
+        "emit_wrong/block_wrong|46,47,48,49",
+        "emit_wrong/boundary_cut|46,47,48,49",
+        "emit_wrong/pass_all|46,47,48,49"
+      ],
+      "evaluation_seed": 2026102310
+    },
+    "50-4-4-7": {
+      "selected_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          46,
+          47,
+          48,
+          49
+        ]
+      ],
+      "spread_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          49
+        ],
+        [
+          1,
+          2,
+          48,
+          49
+        ],
+        [
+          1,
+          47,
+          48,
+          49
+        ],
+        [
+          2,
+          3,
+          4,
+          46
+        ],
+        [
+          3,
+          4,
+          46,
+          47
+        ],
+        [
+          4,
+          46,
+          47,
+          48
+        ],
+        [
+          22,
+          23,
+          24,
+          25
+        ],
+        [
+          22,
+          23,
+          24,
+          26
+        ],
+        [
+          22,
+          23,
+          25,
+          49
+        ],
+        [
+          22,
+          25,
+          48,
+          49
+        ],
+        [
+          23,
+          24,
+          26,
+          47
+        ],
+        [
+          24,
+          26,
+          47,
+          48
+        ],
+        [
+          25,
+          47,
+          48,
+          49
+        ],
+        [
+          26,
+          47,
+          48,
+          49
+        ],
+        [
+          46,
+          47,
+          48,
+          49
+        ]
+      ],
+      "union_placements": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          49
+        ],
+        [
+          1,
+          2,
+          48,
+          49
+        ],
+        [
+          1,
+          47,
+          48,
+          49
+        ],
+        [
+          2,
+          3,
+          4,
+          46
+        ],
+        [
+          3,
+          4,
+          46,
+          47
+        ],
+        [
+          4,
+          46,
+          47,
+          48
+        ],
+        [
+          22,
+          23,
+          24,
+          25
+        ],
+        [
+          22,
+          23,
+          24,
+          26
+        ],
+        [
+          22,
+          23,
+          25,
+          49
+        ],
+        [
+          22,
+          25,
+          48,
+          49
+        ],
+        [
+          23,
+          24,
+          26,
+          47
+        ],
+        [
+          24,
+          26,
+          47,
+          48
+        ],
+        [
+          25,
+          47,
+          48,
+          49
+        ],
+        [
+          26,
+          47,
+          48,
+          49
+        ],
+        [
+          46,
+          47,
+          48,
+          49
+        ]
+      ],
+      "actions": [
+        "emit_correct/block_correct|1,2,3,4",
+        "emit_correct/block_wrong|1,2,3,4",
+        "emit_correct/boundary_cut|1,2,3,4",
+        "emit_correct/pass_all|1,2,3,4",
+        "emit_wrong/block_correct|1,2,3,4",
+        "emit_wrong/block_wrong|1,2,3,4",
+        "emit_wrong/boundary_cut|1,2,3,4",
+        "emit_wrong/pass_all|1,2,3,4",
+        "emit_correct/block_correct|1,2,3,49",
+        "emit_correct/block_wrong|1,2,3,49",
+        "emit_correct/boundary_cut|1,2,3,49",
+        "emit_correct/pass_all|1,2,3,49",
+        "emit_wrong/block_correct|1,2,3,49",
+        "emit_wrong/block_wrong|1,2,3,49",
+        "emit_wrong/boundary_cut|1,2,3,49",
+        "emit_wrong/pass_all|1,2,3,49",
+        "emit_correct/block_correct|1,2,48,49",
+        "emit_correct/block_wrong|1,2,48,49",
+        "emit_correct/boundary_cut|1,2,48,49",
+        "emit_correct/pass_all|1,2,48,49",
+        "emit_wrong/block_correct|1,2,48,49",
+        "emit_wrong/block_wrong|1,2,48,49",
+        "emit_wrong/boundary_cut|1,2,48,49",
+        "emit_wrong/pass_all|1,2,48,49",
+        "emit_correct/block_correct|1,47,48,49",
+        "emit_correct/block_wrong|1,47,48,49",
+        "emit_correct/boundary_cut|1,47,48,49",
+        "emit_correct/pass_all|1,47,48,49",
+        "emit_wrong/block_correct|1,47,48,49",
+        "emit_wrong/block_wrong|1,47,48,49",
+        "emit_wrong/boundary_cut|1,47,48,49",
+        "emit_wrong/pass_all|1,47,48,49",
+        "emit_correct/block_correct|2,3,4,46",
+        "emit_correct/block_wrong|2,3,4,46",
+        "emit_correct/boundary_cut|2,3,4,46",
+        "emit_correct/pass_all|2,3,4,46",
+        "emit_wrong/block_correct|2,3,4,46",
+        "emit_wrong/block_wrong|2,3,4,46",
+        "emit_wrong/boundary_cut|2,3,4,46",
+        "emit_wrong/pass_all|2,3,4,46",
+        "emit_correct/block_correct|3,4,46,47",
+        "emit_correct/block_wrong|3,4,46,47",
+        "emit_correct/boundary_cut|3,4,46,47",
+        "emit_correct/pass_all|3,4,46,47",
+        "emit_wrong/block_correct|3,4,46,47",
+        "emit_wrong/block_wrong|3,4,46,47",
+        "emit_wrong/boundary_cut|3,4,46,47",
+        "emit_wrong/pass_all|3,4,46,47",
+        "emit_correct/block_correct|4,46,47,48",
+        "emit_correct/block_wrong|4,46,47,48",
+        "emit_correct/boundary_cut|4,46,47,48",
+        "emit_correct/pass_all|4,46,47,48",
+        "emit_wrong/block_correct|4,46,47,48",
+        "emit_wrong/block_wrong|4,46,47,48",
+        "emit_wrong/boundary_cut|4,46,47,48",
+        "emit_wrong/pass_all|4,46,47,48",
+        "emit_correct/block_correct|22,23,24,25",
+        "emit_correct/block_wrong|22,23,24,25",
+        "emit_correct/boundary_cut|22,23,24,25",
+        "emit_correct/pass_all|22,23,24,25",
+        "emit_wrong/block_correct|22,23,24,25",
+        "emit_wrong/block_wrong|22,23,24,25",
+        "emit_wrong/boundary_cut|22,23,24,25",
+        "emit_wrong/pass_all|22,23,24,25",
+        "emit_correct/block_correct|22,23,24,26",
+        "emit_correct/block_wrong|22,23,24,26",
+        "emit_correct/boundary_cut|22,23,24,26",
+        "emit_correct/pass_all|22,23,24,26",
+        "emit_wrong/block_correct|22,23,24,26",
+        "emit_wrong/block_wrong|22,23,24,26",
+        "emit_wrong/boundary_cut|22,23,24,26",
+        "emit_wrong/pass_all|22,23,24,26",
+        "emit_correct/block_correct|22,23,25,49",
+        "emit_correct/block_wrong|22,23,25,49",
+        "emit_correct/boundary_cut|22,23,25,49",
+        "emit_correct/pass_all|22,23,25,49",
+        "emit_wrong/block_correct|22,23,25,49",
+        "emit_wrong/block_wrong|22,23,25,49",
+        "emit_wrong/boundary_cut|22,23,25,49",
+        "emit_wrong/pass_all|22,23,25,49",
+        "emit_correct/block_correct|22,25,48,49",
+        "emit_correct/block_wrong|22,25,48,49",
+        "emit_correct/boundary_cut|22,25,48,49",
+        "emit_correct/pass_all|22,25,48,49",
+        "emit_wrong/block_correct|22,25,48,49",
+        "emit_wrong/block_wrong|22,25,48,49",
+        "emit_wrong/boundary_cut|22,25,48,49",
+        "emit_wrong/pass_all|22,25,48,49",
+        "emit_correct/block_correct|23,24,26,47",
+        "emit_correct/block_wrong|23,24,26,47",
+        "emit_correct/boundary_cut|23,24,26,47",
+        "emit_correct/pass_all|23,24,26,47",
+        "emit_wrong/block_correct|23,24,26,47",
+        "emit_wrong/block_wrong|23,24,26,47",
+        "emit_wrong/boundary_cut|23,24,26,47",
+        "emit_wrong/pass_all|23,24,26,47",
+        "emit_correct/block_correct|24,26,47,48",
+        "emit_correct/block_wrong|24,26,47,48",
+        "emit_correct/boundary_cut|24,26,47,48",
+        "emit_correct/pass_all|24,26,47,48",
+        "emit_wrong/block_correct|24,26,47,48",
+        "emit_wrong/block_wrong|24,26,47,48",
+        "emit_wrong/boundary_cut|24,26,47,48",
+        "emit_wrong/pass_all|24,26,47,48",
+        "emit_correct/block_correct|25,47,48,49",
+        "emit_correct/block_wrong|25,47,48,49",
+        "emit_correct/boundary_cut|25,47,48,49",
+        "emit_correct/pass_all|25,47,48,49",
+        "emit_wrong/block_correct|25,47,48,49",
+        "emit_wrong/block_wrong|25,47,48,49",
+        "emit_wrong/boundary_cut|25,47,48,49",
+        "emit_wrong/pass_all|25,47,48,49",
+        "emit_correct/block_correct|26,47,48,49",
+        "emit_correct/block_wrong|26,47,48,49",
+        "emit_correct/boundary_cut|26,47,48,49",
+        "emit_correct/pass_all|26,47,48,49",
+        "emit_wrong/block_correct|26,47,48,49",
+        "emit_wrong/block_wrong|26,47,48,49",
+        "emit_wrong/boundary_cut|26,47,48,49",
+        "emit_wrong/pass_all|26,47,48,49",
+        "emit_correct/block_correct|46,47,48,49",
+        "emit_correct/block_wrong|46,47,48,49",
+        "emit_correct/boundary_cut|46,47,48,49",
+        "emit_correct/pass_all|46,47,48,49",
+        "emit_wrong/block_correct|46,47,48,49",
+        "emit_wrong/block_wrong|46,47,48,49",
+        "emit_wrong/boundary_cut|46,47,48,49",
+        "emit_wrong/pass_all|46,47,48,49"
+      ],
+      "evaluation_seed": 2026102311
+    }
+  },
+  "elapsed_seconds": 36.52428670000518
+}

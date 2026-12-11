@@ -1,0 +1,20 @@
+{
+  "data/action_count_checks.json": "c6531d1007ca811885a938d65197cc6a24d63a18d8410623edfa514f35595e46",
+  "data/conditional_certificate/certificate_pairs.csv": "3c5156b2107fceb8763e166d612a69f8b5f90289047c653ab8a74a37443c0ea2",
+  "data/conditional_certificate/event_envelopes.csv": "70c3aaf75652fa390fad48b761f150e0e58146b105d769a0e516bfdd3a48bf13",
+  "data/conditional_certificate/table_aggregates.csv": "a9cc86cb963644ee29e814343920b9f1975a96782d2e679537b4c4d45be79818",
+  "data/larger_rings/candidate_pools.json": "81f783d3acc2660e126fe1c4a30494771471213f9d6fd315bce5b9b78960832f",
+  "data/larger_rings/common_pool_action_counts.csv": "53ac14cb3d4d987c121248d20982b5935cef1575a67cc6e29c61fcb8ed1352bd",
+  "data/larger_rings/common_pool_summary.csv": "c660795c06345ba2e033dd8480c2405bca4cbef19fd5ac163eea4c913671f550",
+  "data/larger_rings/nominal_checks.csv": "c3b51ec45864f878e64fda8772c7d4222adec704ee1bf8e78027e611e6776929",
+  "data/larger_rings/run_manifest.json": "5ee078f89ba82866dc84f06ad5ede1aa27751f748bb7b704fd09f93a0e6f8367",
+  "data/larger_rings/selected_evaluation.csv": "25ddb28e991b1a04b0a77ccfa0e184e41a2a64cdfa2dc1054ef7528567dda985",
+  "data/larger_rings/selection_action_counts.csv": "1098e7c97893c756ac94c6cea12f224a8e5901c80ad83953253681a75fe0cbd1",
+  "data/small_rings/feasible_baseline.csv": "7dc5fef918367e332a7fa4c0bbe1b1b53d3f1245149f76407fa5dac8beb7e36f",
+  "data/small_rings/full_grid_intervals.csv": "e6b0354b55ef3274848880f0daa33d19fb7130d3320232fe8fa7a26b65873367",
+  "data/small_rings/main_figure_intervals.csv": "cae80dbc2751029dbfa52741f6d27962fff74a9b9133b812293a05fa8f6de816",
+  "data/small_rings/minimax_grid.csv": "ecc1d63b6dd2371f67bdc1d202ac5e26d4a806f0581d400a76afae5de1a2a029",
+  "data/two_hop/ablation_risks.csv": "ea968890296f35a7e7485e2fa701fcbc1c218ad54409a181bf870ca21e2b3b84",
+  "data/two_hop/exact_information_risks.csv": "f1f06a0ba891fbc3caa3c6d00679ab88a39b216ed1fcadfa03e295e9f3f6edc9",
+  "data/two_hop/reliability_orders.csv": "e2588b4aee46448fc4f4b2fce20588389eaaa42c81b7b11129291aad375aa581"
+}
